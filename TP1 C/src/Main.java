@@ -39,26 +39,26 @@ public class Main {
         Scanner lector = new Scanner(System.in);
 
         //Solicito por consola los datos y los cargo en el vehiculo correspondiente a la vuelta
-        for (int i = 0; i < 3; i++) {
+        for (int i = 1; i < 4; i++) {
 
-            Vehiculo v = listaVehiculos.get(i);
+            Vehiculo v = listaVehiculos.get(i-1);
 
 
-            System.out.println("Ingrese la patente del vehiculo");
+            System.out.println("Ingrese la patente del vehiculo " + i);
             String patente = lector.nextLine();
             v.setPatente(patente);
 
-            System.out.println("Ingrese la descripcion del vehiculo");
+            System.out.println("Ingrese la descripcion del vehiculo " + i);
             String descripcion = lector.nextLine();
             v.setDescripcion(descripcion);
 
-            System.out.println("Ingrese un destino para el vehiculo");
+            System.out.println("Ingrese un destino para el vehiculo " + i);
             Destino d1 = new Destino();
             String destino1 = lector.nextLine();
             d1.setLugar(destino1);
             v.registrarDestino(d1);
 
-            System.out.println("Ingrese otro destino para el vehiculo");
+            System.out.println("Ingrese otro destino para el vehiculo " + i);
             Destino d2 = new Destino();
             String destino2= lector.nextLine();
             d2.setLugar(destino2);

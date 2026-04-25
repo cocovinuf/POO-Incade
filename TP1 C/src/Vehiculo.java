@@ -56,7 +56,7 @@ public void generarReporte(){
     System.out.println("La descripcion es: " + this.descripcion);
 
     for (int i = 0; i < this.destinos.size(); i++) {
-        System.out.println("Los destinos son:" + destinos.get(i));
+        System.out.println("Los destinos son:" + destinos.get(i).getLugar());
 
     }
 

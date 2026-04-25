@@ -13,6 +13,10 @@ public class Destino {
         this.lugar = lugar;
     }
 
+    public String getLugar(){
+        return lugar;
+    }
+
     public void setTipoCarga(String c){
         this.tipoCarga = c;
     }
